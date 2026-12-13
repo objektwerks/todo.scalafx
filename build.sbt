@@ -1,7 +1,7 @@
 name := "todo.scalafx"
 organization := "objektwerks"
 version := "0.7-SNAPSHOT"
-scalaVersion := "3.10.2-RC1"
+scalaVersion := "3.10.2-RC2"
 libraryDependencies ++= Seq(
   "org.scalafx" %% "scalafx" % "27.0.0-R39",
   "com.lihaoyi" %% "os-lib" % "0.11.10",
